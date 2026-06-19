@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "story": "Unsere Geschichte",
+    "menu": "Speisekarte",
+    "gallery": "Galerie",
+    "findUs": "Finde uns"
+  },
+  "hero": {
+    "location": "Puerto de Alcudia · Mallorca",
+    "line1": "Essen. Reisen.",
+    "line2": "Wiederholen.",
+    "sub": "Globale Aromen. Nomadischer Geist. Eine Adresse.",
+    "ctaFind": "Finde uns",
+    "ctaMenu": "Speisekarte ansehen"
+  },
+  "status": {
+    "open": "Jetzt geöffnet · 16:00 – 00:00",
+    "opensToday": "Heute ab 16:00 Uhr geöffnet",
+    "closed": "Heute geschlossen — Morgen wieder da"
+  },
+  "concept": {
+    "label": "Unsere Geschichte",
+    "number": "01",
+    "heading": "Eine Küche ohne Grenzen.",
+    "p1": "NOMAD entstand aus einer einfachen Leidenschaft: Die besten Aromen der Welt gehören keinem einzigen Ort. Gyozas aus Japan, Tacos aus Mexiko, Bao aus Taiwan — wir bringen sie unter einem Dach im Herzen von Alcudia zusammen.",
+    "p2": "Alles wird mit Sorgfalt zubereitet, mit Bedacht eingekauft und mit Stolz angerichtet. Wir glauben, dass gutes Essen der beste Reisepass ist — er bringt dich irgendwo hin, ohne dass du deinen Stuhl verlässt.",
+    "p3": "Versteckt im Carrer dels Mariners belohnen wir alle, die die Hauptstraße verlassen. Komm zum Abendessen. Bleib für die Sangria.",
+    "quote": "Amor, Alegría y Cerveza Fría"
+  },
+  "signature": {
+    "eyebrow": "Signature-Gericht",
+    "name": "Gambas Chili Garlic",
+    "price": "18,50€",
+    "desc": "Ganze Garnelen in unserer hausgemachten Chili-Knoblauch-Sauce — kräftig, rauchig, unwiderstehlich. Am besten mit Hausbrot.",
+    "cta": "Zur vollständigen Speisekarte"
+  },
+  "menu": {
+    "number": "02",
+    "heading": "Die Speisekarte",
+    "sub": "Sabores del Mundo",
+    "tabs": {
+      "starters": "Para Compartir",
+      "mains": "Platos Principales",
+      "desserts": "Postres",
+      "drinks": "Getränke"
+    },
+    "note": "Speisekarte saisonalen Änderungen vorbehalten. Allergeninformation auf Anfrage."
+  },
+  "gallery": {
+    "number": "03",
+    "heading": "Das Erlebnis"
+  },
+  "reviews": {
+    "number": "04",
+    "heading": "Was Gäste Sagen"
+  },
+  "findUs": {
+    "number": "05",
+    "heading": "Finde uns",
+    "address": "Carrer dels Mariners, 11\n07400 Alcúdia, Illes Balears",
+    "hoursHeading": "Öffnungszeiten",
+    "monWed": "Mo – Mi",
+    "friSun": "Fr – So",
+    "thu": "Donnerstag",
+    "thuValue": "Geschlossen",
+    "hours": "16:00 – 00:00",
+    "callBtn": "Anrufen",
+    "emailBtn": "E-Mail",
+    "directionsBtn": "Route planen"
+  },
+  "footer": {
+    "tagline": "Essen. Reisen. Wiederholen. · Puerto de Alcudia, Mallorca",
+    "instagram": "Instagram",
+    "copy": "© 2026 Nomad Urban Food Restaurante. Alle Rechte vorbehalten."
+  }
+}

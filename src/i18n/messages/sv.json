@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "story": "Vår Historia",
+    "menu": "Meny",
+    "gallery": "Galleri",
+    "findUs": "Hitta oss"
+  },
+  "hero": {
+    "location": "Puerto de Alcudia · Mallorca",
+    "line1": "Ät. Res.",
+    "line2": "Upprepa.",
+    "sub": "Globala smaker. Nomadisk anda. En adress.",
+    "ctaFind": "Hitta oss",
+    "ctaMenu": "Se meny"
+  },
+  "status": {
+    "open": "Öppet nu · 16:00 – 00:00",
+    "opensToday": "Öppnar idag kl 16:00",
+    "closed": "Stängt idag — Vi är tillbaka imorgon"
+  },
+  "concept": {
+    "label": "Vår Historia",
+    "number": "01",
+    "heading": "Ett kök utan gränser.",
+    "p1": "NOMAD skapades av en enkel besatthet: världens bästa smaker tillhör ingen enskild plats. Gyozas från Japan, tacos från Mexiko, bao från Taiwan — vi samlar dem under ett tak i hjärtat av Alcudia.",
+    "p2": "Allt lagas med omsorg, väljs med eftertanke och anrättas med stolthet. Vi tror att god mat är det bästa passet — det tar dig någonstans utan att du lämnar din stol.",
+    "p3": "Gömt på Carrer dels Mariners belönar vi dem som vandrar bort från huvudgatan. Kom och ät middag. Stanna för Sangrian.",
+    "quote": "Amor, Alegría y Cerveza Fría"
+  },
+  "signature": {
+    "eyebrow": "Signaturrätt",
+    "name": "Gambas Chili Garlic",
+    "price": "18,50€",
+    "desc": "Hela räkor stekta i vår husets chili-vitlökssås — kraftfull, rökig, oemotståndlig. Bäst med husets bröd.",
+    "cta": "Se hela menyn"
+  },
+  "menu": {
+    "number": "02",
+    "heading": "Menyn",
+    "sub": "Sabores del Mundo",
+    "tabs": {
+      "starters": "Para Compartir",
+      "mains": "Platos Principales",
+      "desserts": "Postres",
+      "drinks": "Drycker"
+    },
+    "note": "Menyn kan ändras beroende på säsong. Allergiinformation finns på begäran."
+  },
+  "gallery": {
+    "number": "03",
+    "heading": "Upplevelsen"
+  },
+  "reviews": {
+    "number": "04",
+    "heading": "Vad Folk Säger"
+  },
+  "findUs": {
+    "number": "05",
+    "heading": "Hitta oss",
+    "address": "Carrer dels Mariners, 11\n07400 Alcúdia, Illes Balears",
+    "hoursHeading": "Öppettider",
+    "monWed": "Mån – Ons",
+    "friSun": "Fre – Sön",
+    "thu": "Torsdag",
+    "thuValue": "Stängt",
+    "hours": "16:00 – 00:00",
+    "callBtn": "Ring oss",
+    "emailBtn": "E-post",
+    "directionsBtn": "Vägbeskrivning"
+  },
+  "footer": {
+    "tagline": "Ät. Res. Upprepa. · Puerto de Alcudia, Mallorca",
+    "instagram": "Instagram",
+    "copy": "© 2026 Nomad Urban Food Restaurante. Alla rättigheter förbehållna."
+  }
+}

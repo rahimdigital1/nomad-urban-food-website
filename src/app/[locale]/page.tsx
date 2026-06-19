@@ -3,6 +3,8 @@ import { Concept } from '@/components/sections/Concept'
 import { SignatureDish } from '@/components/sections/SignatureDish'
 import { MenuSection } from '@/components/sections/MenuSection'
 import { Gallery } from '@/components/sections/Gallery'
+import { AtmosphereMoment } from '@/components/sections/AtmosphereMoment'
+import { Reviews } from '@/components/sections/Reviews'
 
 export default function HomePage() {
   return (
@@ -12,6 +14,8 @@ export default function HomePage() {
       <SignatureDish />
       <MenuSection />
       <Gallery />
+      <AtmosphereMoment />
+      <Reviews />
     </main>
   )
 }

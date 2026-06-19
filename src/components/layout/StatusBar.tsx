@@ -15,11 +15,9 @@ export function StatusBar() {
           {label}
         </span>
       </div>
-      <CompassLogo
-        size={18}
-        className="text-nomad-gold/40 animate-spin"
-        style={{ animationDuration: '20s' } as React.CSSProperties}
-      />
+      <div className="text-nomad-gold/40 animate-spin [animation-duration:20s]">
+        <CompassLogo size={18} />
+      </div>
     </div>
   )
 }

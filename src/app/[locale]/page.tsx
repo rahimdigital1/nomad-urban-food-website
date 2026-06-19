@@ -5,6 +5,7 @@ import { MenuSection } from '@/components/sections/MenuSection'
 import { Gallery } from '@/components/sections/Gallery'
 import { AtmosphereMoment } from '@/components/sections/AtmosphereMoment'
 import { Reviews } from '@/components/sections/Reviews'
+import { FindUs } from '@/components/sections/FindUs'
 
 export default function HomePage() {
   return (
@@ -16,6 +17,7 @@ export default function HomePage() {
       <Gallery />
       <AtmosphereMoment />
       <Reviews />
+      <FindUs />
     </main>
   )
 }

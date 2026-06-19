@@ -41,6 +41,39 @@ body {
   color: #F0EAD8;
 }
 
+/* Prevent horizontal bleed from GSAP-pinned gallery */
+body {
+  overflow-x: hidden;
+}
+
+/* Nav link gold underline on hover */
+nav a {
+  position: relative;
+}
+nav a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: #C8922A;
+  transition: width 0.25s ease;
+}
+nav a:hover::after {
+  width: 100%;
+}
+
+/* Slow compass spin utility used in StatusBar */
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.compass-spin {
+  animation: spin-slow 20s linear infinite;
+}
+
 /* Reduced-motion: collapse all transitions/animations */
 @media (prefers-reduced-motion: reduce) {
   *,
